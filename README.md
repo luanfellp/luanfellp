@@ -76,7 +76,7 @@ Meu foco é atuar como **SRE/DevOps**: ambientes mais confiáveis, menos trabalh
 | Projeto | O que é |
 |---|---|
 | [InferenceOps](https://github.com/luanfellp/llm-inference-ops) | Observabilidade para serving de LLMs, base da minha transição para MLOps/LLMOps |
-| [lacrei-devops](https://github.com/luanfellp/lacrei-devops) | API em Staging e Produção com Terraform, AWS EC2, Docker, GitHub Actions e GHCR, com smoke test antes de promover para Prod |
+| [lacrei-devops](https://github.com/luanfellp/lacrei-devops) | Desafio técnico de DevOps: API em Staging e Produção com Terraform, AWS EC2, Docker, GitHub Actions e GHCR, com smoke test antes de promover para Prod |
 
 ---
 
