@@ -4,12 +4,12 @@ Luan Fellipe Moura Palmeira
 
 <p align="center">
 <strong>Coordenador de Infraestrutura (DevOps/SRE)</strong><br/>
-Linux · Kubernetes · Terraform · Proxmox HA · Prometheus/Grafana · CI/CD
+SRE · Kubernetes · GitOps · Terraform · Linux · Proxmox HA · Observabilidade
 </p>
 
 <p align="center">
-<a href="https://linkedin.com/in/luanfelp96">
-<img src="https://img.shields.io/badge/LinkedIn-luanfelp96-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+<a href="https://linkedin.com/in/luan-palmeira">
+<img src="https://img.shields.io/badge/LinkedIn-luan--palmeira-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://luanmoura.com">
 <img src="https://img.shields.io/badge/Portfolio-luanmoura.com-111827?style=flat-square&logo=firefox&logoColor=white"/>
@@ -17,20 +17,21 @@ Linux · Kubernetes · Terraform · Proxmox HA · Prometheus/Grafana · CI/CD
 <a href="mailto:luanpalmer4@gmail.com">
 <img src="https://img.shields.io/badge/Email-luanpalmer4@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
 </a>
-<img src="https://img.shields.io/badge/Remote-Ready-22C55E?style=flat-square&logo=homeadvisor&logoColor=white"/>
 </p>
 
 ---
 
 ## Sobre mim
 
-Iniciei minha trajetória com infraestrutura há quase 10 anos em ambientes militares, onde aos 18 anos tive minha primeira visão do que eram servidores e uma rede corporativa real.
+Coordenador de Infraestrutura na **Smart BR**, com foco em SRE (Site Reliability Engineering) e DevOps. São 8 anos de TI no Exército e cerca de 3 anos em empresas privadas.
 
-Hoje atuo como **Coordenador de Infraestrutura** na Smart BR, liderando a evolução do ambiente e mantendo forte atuação técnica: cluster Proxmox VE em Alta Disponibilidade, Kubernetes, pipelines de CI/CD, Terraform e observabilidade.
+Coordeno a infraestrutura de produção e a entrega contínua:
 
-Meu foco é atuar como **SRE/DevOps**: ambientes mais confiáveis, menos trabalho manual, falhas mais visíveis e recuperação mais rápida. Não só operar infra, mas entender *por que* ela falha e como torná-la mais resiliente.
+- Migração de aplicações para um cluster Kubernetes em alta disponibilidade de 14 nós, feita em dupla com um colega
+- Argo CD implantado em produção (GitOps) em 4 aplicações ERP/CRM, com deploy blue-green por Argo Rollouts e sem downtime na migração
+- Cluster Proxmox VE de 16 nós atualizado e colocado em alta disponibilidade, hoje sob minha coordenação
 
-> **Minha trilha atual:** Infra Sólida → Automação → Observabilidade → Confiabilidade
+Os repositórios daqui são projetos pessoais e de estudo, incluindo os que usam nuvem.
 
 ---
 
@@ -51,6 +52,8 @@ Meu foco é atuar como **SRE/DevOps**: ambientes mais confiáveis, menos trabalh
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![Argo Rollouts](https://img.shields.io/badge/Argo%20Rollouts-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
@@ -61,13 +64,15 @@ Meu foco é atuar como **SRE/DevOps**: ambientes mais confiáveis, menos trabalh
 ![Loki](https://img.shields.io/badge/Loki-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Zabbix](https://img.shields.io/badge/Zabbix-CC2936?style=flat-square&logo=zabbix&logoColor=white)
 
-**Redes**
+**Redes e balanceamento**
 
 ![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white)
+![HAProxy](https://img.shields.io/badge/HAProxy%20%2B%20Keepalived-106DA9?style=flat-square)
 
-**Cloud (em desenvolvimento)**
+**Cloud (estudo e projetos pessoais)**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
 ---
 
@@ -75,20 +80,20 @@ Meu foco é atuar como **SRE/DevOps**: ambientes mais confiáveis, menos trabalh
 
 | Projeto | O que é |
 |---|---|
-| [InferenceOps](https://github.com/luanfellp/llm-inference-ops) | Observabilidade para serving de LLMs, base da minha transição para MLOps/LLMOps |
-| [lacrei-devops](https://github.com/luanfellp/lacrei-devops) | Desafio técnico de DevOps: API em Staging e Produção com Terraform, AWS EC2, Docker, GitHub Actions e GHCR, com smoke test antes de promover para Prod |
+| [gke-gitea-observability](https://github.com/luanfellp/gke-gitea-observability) | Gitea em um GKE com nós privados: Terraform, Argo CD, Prometheus, Grafana e Loki, com alerta testado de ponta a ponta e evidências no repositório |
+| [progressive-delivery-lab](https://github.com/luanfellp/progressive-delivery-lab) | Canary com rollback automático (Go, Argo Rollouts, Traefik, Prometheus), em um GCP simulado |
+| [terraform-aws-eks-modular](https://github.com/luanfellp/terraform-aws-eks-modular) | Módulos Terraform de VPC e EKS, testados localmente com MiniStack e no GitHub Actions |
+| [llm-inference-ops](https://github.com/luanfellp/llm-inference-ops) | Observabilidade para serving de LLMs: regras Prometheus testadas e dashboards Grafana |
 
 ---
 
-## O que estou construindo
+## O que estou aprofundando
 
-| Área | O que estou aprofundando |
+| Área | Foco |
 |---|---|
-| ☁️ Cloud | Fundamentos AWS: redes, segurança, observabilidade, Terraform + EKS |
-| 📐 SRE | Conceitos de SLI/SLO, error budget, postmortems, runbooks |
-| 🤖 Automação | Redução de toil com scripts e IaC |
-| 🔭 Observabilidade | Alertas acionáveis, dashboards orientados a falhas |
-| 🧠 LLMOps | Serving e observabilidade de inferência (vLLM, Ollama, llama.cpp) |
+| ☁️ Cloud | Fundamentos de AWS e GCP: redes, segurança e Terraform |
+| 📐 SRE | SLI/SLO, error budget, postmortems e runbooks |
+| 🔭 Observabilidade | Alertas acionáveis e dashboards orientados a falhas |
 
 ---
 
@@ -101,7 +106,7 @@ Meu foco é atuar como **SRE/DevOps**: ambientes mais confiáveis, menos trabalh
 03/2026 – 09/2026  │ Analista de Infraestrutura Pleno → Smart BR
                    │ Kubernetes · Terraform · Prometheus · Grafana · Jenkins · GitHub Actions
                    │
-12/2024 – 03/2026  │ Analista de Infraestrutura Júnior → Smart BR
+12/2024 – 03/2026  │ Analista de Infraestrutura        → Smart BR
                    │ Linux · Docker · Kubernetes · Redes
                    │
 04/2024 – 11/2024  │ Analista Técnico I → SPSCOM
@@ -115,7 +120,7 @@ Meu foco é atuar como **SRE/DevOps**: ambientes mais confiáveis, menos trabalh
 
 ## Formação & Certificações
 
-🎓 Tecnólogo em Administração de Redes e Sistemas — Cruzeiro do Sul (em andamento, conclusão 05/2028)  
+🎓 Tecnólogo em Administração de Redes e Sistemas — Cruzeiro do Sul (em andamento, conclusão 12/2027)  
 ☁️ AWS Serverless – Demonstrated (AWS Training and Certification)  
 ☁️ AWS Educate Introduction to Cloud 101  
 🔁 Scrum Foundation Professional Certification (SFPC™)  
@@ -124,5 +129,4 @@ Meu foco é atuar como **SRE/DevOps**: ambientes mais confiáveis, menos trabalh
 
 ---
 
-Disponível para oportunidades remotas em **SRE, DevOps e Infraestrutura**.  
-[linkedin.com/in/luanfelp96](https://linkedin.com/in/luanfelp96) · [luanmoura.com](https://luanmoura.com)
+[linkedin.com/in/luan-palmeira](https://linkedin.com/in/luan-palmeira) · [luanmoura.com](https://luanmoura.com)
